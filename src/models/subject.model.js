@@ -17,7 +17,7 @@ const subjectSchema = new mongoose.Schema({
     goalHours: {
         type: Number,
         required: true,
-        default: 0,
+        default: 0,  //todo: default: Date.now ???
     },
 
 });
