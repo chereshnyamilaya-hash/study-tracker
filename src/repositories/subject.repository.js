@@ -18,7 +18,7 @@ class SubjectRepository {
         return Subject.find();
     }
 
-    async getSubjectsByName(name) {
+    async getSubjectByName(name) {
         return Subject.findOne({name});
     }
 
