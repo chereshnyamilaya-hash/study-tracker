@@ -9,6 +9,20 @@ class SubjectService {
             }
             return SubjectRepository.createSubject(subjectData);
     }
+    async deleteSubject(id) {
+        const subject = await SubjectRepository.getSubjectById(id);
+        if(!subject){
+            throw new Error('Subject not found');
+        }
+        return SubjectRepository.deleteSubject(id);
+    }
+    async updateSubject(id, subjectData) {
+        const subject = await SubjectRepository.getSubjectById(id);
+        if(!subject){
+            throw new Error('Subject not found');
+        }
+        return SubjectRepository.updateSubject(id, subjectData);
+    }
 
 
 
