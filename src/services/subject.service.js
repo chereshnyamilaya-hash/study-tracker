@@ -49,3 +49,5 @@ class SubjectService {
         return subject;
     }
 }
+
+export default new SubjectService();
