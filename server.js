@@ -2,11 +2,18 @@ import express from 'express';
 import mongoose from 'mongoose';
 import config from "./src/configuration/config.js";
 import DatabaseConnectionError from "./src/errors/dataBaseConnectError.js";
+import errorHandler from "./src/middlewares/error.middleware.js";
 
 
 const app = express();
 
 app.use(express.json());
+
+//todo routes
+
+
+app.use(errorHandler)
+
 
 const connectDB = async () => {
     try {

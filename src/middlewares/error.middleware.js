@@ -6,6 +6,15 @@ const errorHandler = (err, req, res, next) => {
             "timestamp": new Date().toISOString(),
             "message": err.message,
             "status": err.status,
+            "path":`${req.path}`,
         })
     }
+    return res.status(500).json({
+        "timestamp": new Date().toISOString(),
+        "message": err.message,
+        "status": 500,
+        "path": `${req.path}`,
+    })
 }
+
+export default errorHandler;
