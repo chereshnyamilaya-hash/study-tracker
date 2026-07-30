@@ -1,5 +1,5 @@
 import SubjectRepository from "../repositories/subject.repository.js";
-import NotFoundError from "../errors/NotFoundError.js";
+import NotFoundError from "../errors/subjectLayer/NotFoundError.js";
 
 
 class SubjectService {
